@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #130b24; /* Темно-фіолетовий фон у стилі логотипу */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+.header {
+    background-color: #1d1136;
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f5b800; /* Золотисто-жовтий акцент */
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+.logo-img {
+    height: 48px;
+    width: auto;
+    border-radius: 6px;
+}
+
+.nav a {
+    color: #e0d8f0;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #f5b800;
+}
+
+/* Головний екран */
+.hero {
+    background: radial-gradient(circle at top right, #3a1f70, #130b24 70%);
+    padding: 60px 0 0;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(245, 184, 0, 0.15);
+    color: #f5b800;
+    border: 1px solid #f5b800;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #d0c7e3;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f5b800;
+    color: #130b24;
+    padding: 14px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffd038;
+    transform: translateY(-2px);
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px 12px 0 0;
+}
+
+/* Секції */
+.section {
+    padding: 70px 0;
+}
+
+.bg-purple-dark {
+    background-color: #1b1033;
+}
+
+.section-title {
+    font-size: 2.1rem;
+    text-align: center;
+    margin-bottom: 45px;
+    color: #ffffff;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #f5b800;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+/* Картки інфо про клуб */
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.info-card {
+    background-color: #241642;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 3px solid #f5b800;
+}
+
+.info-card h3 {
+    font-size: 1rem;
+    color: #f5b800;
+    margin-bottom: 8px;
+}
+
+.info-card a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Склад команди */
+.roster-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.roster-group {
+    background-color: #241642;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.roster-group h3 {
+    color: #f5b800;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 6px;
+}
+
+.roster-group ul {
+    list-style: none;
+}
+
+.roster-group li {
+    padding: 6px 0;
+    color: #e5dff2;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.07);
+}
+
+.roster-group li:last-child {
+    border-bottom: none;
+}
+
+.roster-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.roster-photos img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #3c266b;
+}
+
+.roster-photos .wide-photo {
+    grid-column: span 2;
+    height: 220px;
+}
+
+/* Найближчі матчі */
+.matches-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.matches-lead {
+    font-size: 1.1rem;
+    color: #d0c7e3;
+    margin-bottom: 25px;
+}
+
+.match-card {
+    background-color: #241642;
+    padding: 20px 25px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border-left: 5px solid #f5b800;
+}
+
+.match-date {
+    color: #f5b800;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.match-teams {
+    font-size: 1.3rem;
+    margin: 5px 0;
+}
+
+.match-location {
+    color: #a99ec2;
+    font-size: 0.9rem;
+}
+
+.match-poster img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Галерея */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #3c266b;
+}
+
+/* Підвал */
+.footer {
+    background-color: #0d0719;
+    text-align: center;
+    padding: 25px 0;
+    color: #8c7fa8;
+    border-top: 1px solid #241642;
+}
+
+/* Адаптація під телефон */
+@media (max-width: 850px) {
+    .hero-grid,
+    .roster-layout,
+    .matches-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+}
